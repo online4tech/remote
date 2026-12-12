@@ -429,7 +429,7 @@ fun RecDialog(vm: AppVM, onClose: () -> Unit) {
             listOf(RecMode.Both to "فيديو + قوائم", RecMode.Menus to "قوائم فقط", RecMode.Video to "فيديو فقط").forEach { (m, label) ->
                 val on = vm.recMode == m
                 Glass(Modifier.weight(1f), border = if (on) O4T.Amber else O4T.Border.copy(alpha = 0.4f),
-                    bg = if (on) O4T.Amber.copy(alpha = 0.18f) else O4T.Surface, corner = 14.dp, onClick = { vm.setRecMode(m) }) {
+                    bg = if (on) O4T.Amber.copy(alpha = 0.18f) else O4T.Surface, corner = 14.dp, onClick = { vm.chooseRecMode(m) }) {
                     Text(label, color = if (on) O4T.Amber else O4T.Text, fontSize = 13.sp, textAlign = TextAlign.Center,
                         modifier = Modifier.fillMaxWidth().padding(vertical = 10.dp))
                 }

@@ -280,7 +280,7 @@ class AppVM(app: Application) : AndroidViewModel(app) {
 
     fun stopRec() { stopFlag = true; runCatching { recConn?.disconnect() } }
 
-    fun setRecMode(m: RecMode) { if (!recording) recMode = m }
+    fun chooseRecMode(m: RecMode) { if (!recording) recMode = m }
 
     override fun onCleared() { session?.close(); super.onCleared() }
 }
